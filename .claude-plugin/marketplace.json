@@ -1,0 +1,14 @@
+{
+  "name": "cheat-forge",
+  "description": "Cheat Forge plugin for Claude Code",
+  "owner": {
+    "name": "Cheat Forge"
+  },
+  "plugins": [
+    {
+      "name": "cheat-forge",
+      "source": "./",
+      "description": "Plays a cheater against your own Roblox game, offline: fires every remote at your real server scripts and shows what a cheater would get."
+    }
+  ]
+}
